@@ -1,0 +1,507 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "ballpark", serif;
+}
+
+@font-face {
+    font-family: "ballpark";
+    src: url("../polices/ballpark.eot");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "ballpark_ttf";
+    src: url("../polices/ballpark.ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "ballpark_woff";
+    src: url("../polices/ballpark.woff");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "dayrom_eot";
+    src: url("../polices/dayrom.eot");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "dayrom_ttf";
+    src: url("../polices/dayrom.ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "dayrom_woff";
+    src: url("../polices/dayrom.woff");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    background-color: #fff7d9;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+header,
+main {
+    width: 90%;
+    margin: auto;
+
+}
+
+main {
+    margin-top: 15px;
+    margin-bottom: 50px;
+}
+
+.header h2 {
+    margin-left: 70px;
+    margin-top: 0px;
+    font-family: "ballpark_ttf", serif;
+
+}
+
+.header p {
+    margin-top: 15px;
+}
+
+.header-texte {
+    font-family: "ballpark", serif;
+    margin-bottom: 10px;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: black;
+    padding: 10px
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    margin-top: 90px;
+
+}
+
+.header2,
+img {
+    margin-top: 0px;
+}
+
+.header2,
+a {
+    margin-top: 0px;
+}
+
+/* MAIN */
+.hero-section {
+    border-radius: 10px;
+    height: 250px;
+    width: 95%;
+    margin: 0 auto;
+    margin-top: 0px;
+    margin-bottom: 50px;
+    background-image: url("../images/sanfrancisco.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+
+
+}
+
+.a-propos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 95%;
+    margin: 0 auto;
+}
+
+.a-propos-texte {
+
+    width: 63%;
+}
+
+.a-propos-card {
+    width: 35%;
+    height: 300px;
+    background-color: gray;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+}
+
+.a-propos-card h2 {
+    width: 95%;
+    margin: auto;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-family: "dayrom_ttf";
+    font-size: medium;
+    text-align: justify;
+}
+
+
+.a-propos-card-image {
+    width: 20%;
+    margin: auto;
+    margin-bottom: 5px;
+
+}
+
+.a-propos-card-texte {
+
+    text-align: justify;
+    width: 95%;
+    margin: auto;
+    margin-bottom: 10px;
+    font-family: "dayrom_woff";
+    font-size: small;
+}
+
+.titre-aprops {
+    font-family: "dayrom_ttf";
+}
+
+.a-propos-paragraphe-texte {
+
+    font-family: "dayrom_eot";
+    text-align: justify;
+    width: 95%;
+    margin: auto;
+    margin-bottom: 15px;
+    font-size: small;
+}
+
+.bulle {
+    width: 10px;
+    height: 10px;
+    margin-top: 215px;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: -15px;
+}
+
+
+.dark {
+    display: flex;
+    width: 100%;
+    height: 50px;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background-color: black;
+
+
+}
+
+
+.button {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.voir {
+    color: white;
+}
+
+.dark-text {
+    font-size: small;
+    margin-left: 15px;
+}
+
+button {
+    background-color: rgb(148, 29, 29);
+    height: 5px;
+    margin: 10px;
+    border-radius: 5px;
+
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+
+}
+
+.titre {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 10px;
+    text-align: justify;
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.titre img {
+    width: 30px;
+}
+
+
+
+.a-propos1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+span {
+    color: red;
+    text-decoration: underline;
+}
+
+
+.icone {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.box img {
+    margin-top: 10px;
+    width: 30px;
+}
+
+.bordure h2 {
+    padding: 15px;
+}
+
+.bordure img {
+    display: flex;
+    margin: auto;
+}
+
+.bordure p {
+    padding: 10px;
+}
+
+
+.ico {
+    display: flex;
+    margin: auto;
+}
+
+.separer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.image-sous-hr {
+    width: 30px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -3px;
+}
+
+
+/* FOOTER */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    width: 85%;
+    margin: 0 auto;
+    margin-bottom: 10px;
+}
+
+.footer h2 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-family: "dayrom_ttf";
+    font-size: medium;
+}
+
+.footer-card {
+    width: 30%;
+}
+
+.images {
+    display: flex;
+    gap: 5px;
+
+}
+
+.images .image img {
+    height: 40px;
+    border: 1px solid black;
+
+}
+
+.footer-card-list {
+    width: 20%;
+}
+
+.card-list-titre {
+    text-align: left;
+}
+
+
+.footer-card-texte {
+    margin-bottom: 5px;
+    font-family: "dayrom_woff";
+}
+
+.list {
+    display: flex;
+    color: rgb(247, 17, 17);
+}
+
+.puce {
+    font-size: x-small;
+    list-style: url("../images/ico_liensexterne.png");
+    width: 100%;
+    margin-left: 10px;
+}
+
+/* responsivité */
+
+@media (max-width: 768px) {
+    header, main {
+        width: 95%;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .header h2 {
+        margin-left: 0;
+        font-size: 1.6rem;
+    }
+
+    nav ul {
+        margin-top: 10px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .hero-section {
+        height: 220px;
+        background-position: center;
+    }
+
+    .a-propos {
+        flex-direction: column;
+        width: 100%;
+        gap: 18px;
+    }
+
+    .a-propos-texte,
+    .a-propos-card {
+        width: 100%;
+    }
+
+    .a-propos-card {
+        height: auto;
+        padding: 12px;
+    }
+
+    .titre {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .icone,
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .footer-card,
+    .footer-card-list {
+        width: 100%;
+    }
+
+    .images .image img {
+        height: 36px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    header {
+        padding-top: 8px;
+    }
+
+    nav ul {
+        margin-top: 6px;
+        gap: 4px;
+    }
+
+    .hero-section {
+        height: 160px;
+        background-position: center;
+    }
+
+    .bulle {
+        display: none;
+    }
+
+    .titre img {
+        width: 24px;
+    }
+
+    .a-propos-card h2,
+    .a-propos-card-texte,
+    .a-propos-paragraphe-texte {
+        font-size: 0.95rem;
+    }
+
+    .button {
+        padding: 8px;
+    }
+
+    button {
+        height: auto;
+        padding: 8px 10px;
+    }
+
+    .footer {
+        width: 100%;
+        padding-bottom: 12px;
+    }
+
+    .images .image img {
+        height: 30px;
+    }
+
+    /* petites corrections pour espacement */
+    .titre, .a-propos-texte {
+        padding-left: 6px;
+        padding-right: 6px;
+    }
+}
